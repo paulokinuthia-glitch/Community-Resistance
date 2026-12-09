@@ -43,7 +43,7 @@ copies on 9 December 2026:
 | 04_event_time.do | 524 | `89d01d7b1f25c56fd8c770775b91b31707394deb1b8ae3e2e73aceecf441d8d7` |
 | 05_coclustering.do | 496 | `3e6b2b3cba2f79d8a23081f4f8c49f411662974dd1a51c1bc4620fa6e0229459` |
 | 06_nonstate_hotspot.do | 377 | `d724e3b0993d5654e3ce7a435272ca7eb0594ac6113e82850a501da31e52f8c4` |
-| 07_state_vs_nonstate.do | 324 | `87bbb06e61b74ecca61761795a6079ca9d9a64f7cca380a9d32f0d38b7f1e343` |
+| 07_state_vs_nonstate.do | 333 | `87bbb06e61b74ecca61761795a6079ca9d9a64f7cca380a9d32f0d38b7f1e343` |
 
 The earlier December 2025 monthly pipeline (`extended_analysis_fixed.do`)
 lives on branch `claude/debug-stata-do-file-011Jr7fzuMKV5sozhCL51ToN` and is
